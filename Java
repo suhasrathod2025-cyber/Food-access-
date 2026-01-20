@@ -1,0 +1,5 @@
+document.querySelectorAll('.menu-item').forEach(item => {
+    item.addEventListener('click', () => {
+        alert('Item added to cart! (This is a demo)');
+    });
+});
